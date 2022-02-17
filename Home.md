@@ -9,6 +9,8 @@ The Centre for Humanitarian Data is focused on increasing the use and impact of 
 
 ## Project Ideas for the Google Summer of Code
 
+The Centre for Humanitarian Data is delighted to take part in the Google Summer of Code. If you have questions on our projects outlined below, please feel free to reach out to our mentors on ...
+
 #### Phonetic Name Matching of Administrative Names
 
 Information managers and others who need to use humanitarian data have historically faced issues in obtaining it in a usable form. Although there have been improvements in recent years, one problem that still arises is how to handle datasets where data about administrative areas has not been standardised. This was a significant challenge for the Centre's groundbreaking [COVID-19 Data Explorer](https://data.humdata.org/visualization/covid19-humanitarian-operations/) which brings together 58 datasets covering 63 countries and overlays the data on to a map.
@@ -21,4 +23,4 @@ The idea for this project would be to try alternative algorithms to see if there
 
 Given this [base data](https://github.com/OCHA-DAP/google-summer-of-code/blob/main/data/admin_data.yaml), try to see how to match "Admin1" names from [this real world data](https://github.com/OCHA-DAP/google-summer-of-code/raw/main/data/Vaccine%20coverage%20at%20subnational%20level%20-%20Data.csv).
 
-The main skills required are Python programming. Expertise in phonetic name matching is desirable. This project would suit someone interested in data engineering or data science.
+The main skills required are Python programming. Expertise in phonetic name matching is desirable. This project would suit someone interested in data engineering or data science. For 
