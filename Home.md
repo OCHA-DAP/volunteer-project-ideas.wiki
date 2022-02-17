@@ -7,4 +7,12 @@ The Centre for Humanitarian Data is focused on increasing the use and impact of 
 
 <img align="right" src="https://github.com/OCHA-DAP/google-summer-of-code/raw/main/images/GSOC.png"/>
 
-### Project Ideas for the Google Summer of Code
+## Project Ideas for the Google Summer of Code
+
+#### Phonetic Name Matching of Administrative Names
+
+Information managers and others who need to use humanitarian data have historically faced issues in obtaining it in a usable form. Although there have been improvements in recent years, one problem that still arises is how to handle datasets where data about administrative areas has not been standardised. This was a significant challenge for the Centre's groundbreaking [COVID-19 Data Explorer](https://data.humdata.org/visualization/covid19-humanitarian-operations/) which brings together 58 datasets covering 63 countries.
+
+![[lala](https://data.humdata.org/visualization/covid19-humanitarian-operations/)](https://github.com/OCHA-DAP/google-summer-of-code/raw/main/images/coviddataexplorer.gif)
+
+
