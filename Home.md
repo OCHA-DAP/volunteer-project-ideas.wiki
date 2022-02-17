@@ -1,1 +1,1 @@
-# Google Summer of Code
+![](https://github.com/OCHA-DAP/google-summer-of-code/raw/main/GSOC.png)
