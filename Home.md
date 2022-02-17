@@ -23,4 +23,23 @@ The idea for this project would be to try alternative algorithms to see if there
 
 Given this [base data](https://github.com/OCHA-DAP/google-summer-of-code/blob/main/data/admin_data.yaml), try to see how to match "Admin1" names from [this real world data](https://github.com/OCHA-DAP/google-summer-of-code/raw/main/data/Vaccine%20coverage%20at%20subnational%20level%20-%20Data.csv).
 
-The main skills required are Python programming. Expertise in phonetic name matching is desirable. This project would suit someone interested in data engineering or data science. For 
+The main skills required are Python programming. Expertise in phonetic name matching is desirable. This project would suit someone interested in data engineering or data science.
+
+### Current and historic exchange rate conversion
+
+Surprisingly exchange rate conversion libraries are limited and often subscriptions to commercial services are needed in order to obtain historic rates. Typically they are aimed at the financial industry rather than humanitarians and hence offer granularity beyond what is needed in the humanitarian space at fees that smaller organisations would not be able to afford. 
+
+The objective of this project is to write an exchange rate conversion library with suitable methods like:
+
+```
+get_current_rate(currency: str)
+get_historic_rate(currency: str, date: datetime)
+```
+
+`currency` should be an ISO3 currency code like GBP (UK currency) or AFN (Afghan currency). Where a date falls between the available data, interpolation is needed.
+
+The source of information for that library should be a public source such as the [US Treasury](https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/treasury-reporting-rates-of-exchange) or [IMF](https://www.imf.org/external/np/fin/data/param_rms_mth.aspx). The difficulty is that they will often not include the ISO3 code and a further complication is that sometimes countries change their currency.
+
+The first part of the project is to assess the available sources to see which is most suitable. Subsequently, cleaning and transformation of the data is needed. One question is if this happens within the library or if there needs to be a separate process running, for example daily on GitHub Actions, to prepare the data the library needs. The last part is the implementation of the library itself (including any interpolation).
+
+The main skills required are Python programming. Expertise in finance would be helpful. This project would suit someone interested in data engineering or data science.
