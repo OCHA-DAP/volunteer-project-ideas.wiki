@@ -11,7 +11,7 @@ The Centre for Humanitarian Data is focused on increasing the use and impact of 
 
 #### Phonetic Name Matching of Administrative Names
 
-Information managers and others who need to use humanitarian data have historically faced issues in obtaining it in a usable form. Although there have been improvements in recent years, one problem that still arises is how to handle datasets where data about administrative areas has not been standardised. This was a significant challenge for the Centre's groundbreaking [COVID-19 Data Explorer](https://data.humdata.org/visualization/covid19-humanitarian-operations/) which brings together 58 datasets covering 63 countries.
+Information managers and others who need to use humanitarian data have historically faced issues in obtaining it in a usable form. Although there have been improvements in recent years, one problem that still arises is how to handle datasets where data about administrative areas has not been standardised. This was a significant challenge for the Centre's groundbreaking [COVID-19 Data Explorer](https://data.humdata.org/visualization/covid19-humanitarian-operations/) which brings together 58 datasets covering 63 countries and overlays the data on to a map.
 
 [<img src="https://github.com/OCHA-DAP/google-summer-of-code/raw/main/images/coviddataexplorer.gif"/>](https://data.humdata.org/visualization/covid19-humanitarian-operations/)
 
