@@ -23,7 +23,7 @@ The idea for this project would be to try alternative algorithms to see if there
 
 Given this [base data](https://github.com/OCHA-DAP/google-summer-of-code/blob/main/data/admin_data.yaml), try to see how to match "Admin1" names from [this real world data](https://github.com/OCHA-DAP/google-summer-of-code/raw/main/data/Vaccine%20coverage%20at%20subnational%20level%20-%20Data.csv).
 
-The main skills required are Python programming. Expertise in phonetic name matching is desirable. This project would suit someone interested in data engineering or data science.
+The main skill required is Python programming. Expertise in phonetic name matching is desirable. This project would suit someone interested in data engineering or data science.
 
 #### Current and historic exchange rate conversion
 
@@ -42,4 +42,4 @@ The source of information for that library should be a public source such as the
 
 The first part of the project is to assess the available sources to see which is most suitable. Subsequently, cleaning and transformation of the data is needed. One question is if this happens within the library or if there needs to be a separate process running, for example daily on GitHub Actions, to prepare the data the library needs. The last part is the implementation of the library itself (including any interpolation).
 
-The main skills required are Python programming. Expertise in finance would be helpful. This project would suit someone interested in data engineering or data science.
+The main skill required is Python programming. Expertise in finance would be helpful. This project would suit someone interested in data engineering or data science.
