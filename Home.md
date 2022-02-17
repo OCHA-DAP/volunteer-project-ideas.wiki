@@ -27,7 +27,7 @@ The main skills required are Python programming. Expertise in phonetic name matc
 
 #### Current and historic exchange rate conversion
 
-Surprisingly exchange rate conversion libraries are limited and often subscriptions to commercial services are needed in order to obtain historic rates. Typically they are aimed at the financial industry rather than humanitarians and hence offer granularity beyond what is needed in the humanitarian space at fees that smaller organisations would not be able to afford. 
+Surprisingly there are limited options available for Python exchange rate conversion libraries and often subscriptions to commercial services are needed in order to obtain historic rates. Typically they are aimed at the financial industry rather than humanitarians and hence offer granularity beyond what is needed in the humanitarian space at fees that smaller organisations would not be able to afford. 
 
 The objective of this project is to write an exchange rate conversion library with suitable methods like:
 
