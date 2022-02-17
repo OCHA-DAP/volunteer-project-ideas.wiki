@@ -25,7 +25,7 @@ Given this [base data](https://github.com/OCHA-DAP/google-summer-of-code/blob/ma
 
 The main skills required are Python programming. Expertise in phonetic name matching is desirable. This project would suit someone interested in data engineering or data science.
 
-### Current and historic exchange rate conversion
+#### Current and historic exchange rate conversion
 
 Surprisingly exchange rate conversion libraries are limited and often subscriptions to commercial services are needed in order to obtain historic rates. Typically they are aimed at the financial industry rather than humanitarians and hence offer granularity beyond what is needed in the humanitarian space at fees that smaller organisations would not be able to afford. 
 
