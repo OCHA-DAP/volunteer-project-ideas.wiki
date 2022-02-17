@@ -19,4 +19,6 @@ For that visual, a simple phonetic name matcher was implemented as part of the [
 
 The idea for this project would be to try alternative algorithms to see if there are any that work better. This could involve writing an algorithm from scratch or building on existing libraries like [abydos](https://pypi.org/project/abydos/).
 
+Given this [base data](https://github.com/OCHA-DAP/google-summer-of-code/blob/main/data/admin_data.yaml), try to see how to match "Admin1" names from [this real world data](https://github.com/OCHA-DAP/google-summer-of-code/raw/main/data/Vaccine%20coverage%20at%20subnational%20level%20-%20Data.csv).
 
+The main skills required are Python programming. Expertise in phonetic name matching is desirable. This project would suit someone interested in data engineering or data science.
