@@ -5,11 +5,11 @@ The Centre for Humanitarian Data is focused on increasing the use and impact of 
 
 ***
 
-[<img align="right" src="https://github.com/OCHA-DAP/google-summer-of-code/raw/main/images/GSOC.png"/>](https://g.co/gsoc)
+<img align="right" src="https://github.com/OCHA-DAP/google-summer-of-code/raw/main/images/volunteer.png"/>
 
-## Project Ideas for the Google Summer of Code
+## Volunteer Project Ideas
 
-Below we outline some projects that can be attempted for the Google Summer of Code. Completion of these projects will bring benefits not just to the our work but more widely to the humanitarian community. They have been chosen to be as self contained as possible. If you have questions, please feel free to reach out to our mentors on ...
+Below we outline some projects that can be attempted by volunteers. Completion of these projects will bring benefits not just to the our work but more widely to the humanitarian community. They have been chosen to be as self contained as possible. If you have questions, please feel free to reach out to our mentors on ...
 
 #### Phonetic Name Matching of Administrative Names
 
