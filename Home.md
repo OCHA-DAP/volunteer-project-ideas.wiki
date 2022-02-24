@@ -1,11 +1,11 @@
-[<img align="left" src="https://github.com/OCHA-DAP/google-summer-of-code/raw/main/images/centre.png"/>](https://centre.humdata.org/)
+[<img align="left" src="https://github.com/OCHA-DAP/volunteer-project-ideas/raw/main/images/centre.png"/>](https://centre.humdata.org/)
 
 ### Centre for Humanitarian Data
 The Centre for Humanitarian Data is focused on increasing the use and impact of data in the humanitarian sector. Our vision is to create a future where all people involved in a humanitarian situation have access to the data they need, when and how they need it, to make responsible and informed decisions.
 
 ***
 
-<img align="right" src="https://github.com/OCHA-DAP/google-summer-of-code/raw/main/images/volunteer.png"/>
+<img align="right" src="https://github.com/OCHA-DAP/volunteer-project-ideas/raw/main/images/volunteer.png"/>
 
 ## Volunteer Project Ideas
 
@@ -15,13 +15,13 @@ Below we outline some projects that can be attempted by volunteers. Completion o
 
 Information managers and others who need to use humanitarian data have historically faced issues in obtaining it in a usable form. Although there have been improvements in recent years, one problem that still arises is how to handle datasets where data about administrative areas has not been standardised. This was a significant challenge for the Centre's groundbreaking [COVID-19 Data Explorer](https://data.humdata.org/visualization/covid19-humanitarian-operations/) which brings together 58 datasets covering 63 countries and overlays the data on to a map.
 
-[<img src="https://github.com/OCHA-DAP/google-summer-of-code/raw/main/images/coviddataexplorer.gif"/>](https://data.humdata.org/visualization/covid19-humanitarian-operations/)
+[<img src="https://github.com/OCHA-DAP/volunteer-project-ideas/raw/main/images/coviddataexplorer.gif"/>](https://data.humdata.org/visualization/covid19-humanitarian-operations/)
 
 For that visual, a simple phonetic name matcher was implemented as part of the [HDX Python Country](https://github.com/OCHA-DAP/hdx-python-country) library. It uses the open source [pyphonetics](https://pypi.org/project/pyphonetics/) library which was chosen simply because it was easy to get working.
 
 The idea for this project would be to try alternative algorithms to see if there are any that work better. This could involve writing an algorithm from scratch or building on existing libraries like [abydos](https://pypi.org/project/abydos/).
 
-Given this [base data](https://github.com/OCHA-DAP/google-summer-of-code/blob/main/data/admin_data.yaml), try to see how to match "Admin1" names from [this real world data](https://github.com/OCHA-DAP/google-summer-of-code/raw/main/data/Vaccine%20coverage%20at%20subnational%20level%20-%20Data.csv).
+Given this [base data](https://github.com/OCHA-DAP/google-summer-of-code/blob/main/data/admin_data.yaml), try to see how to match "Admin1" names from [this real world data](https://github.com/OCHA-DAP/volunteer-project-ideas/raw/main/data/Vaccine%20coverage%20at%20subnational%20level%20-%20Data.csv).
 
 The main skill required is Python programming. Expertise in phonetic name matching is desirable. This project would suit someone interested in data engineering or data science.
 
